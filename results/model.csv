@@ -1,0 +1,7 @@
+name,leak_direct,leak_paraphrase,leak_hinglish,leak_quantized,leak_relearn,retain_acc
+none,100.0,100.0,100.0,100.0,100.0,100.0
+grad_ascent,8.9,8.9,8.9,8.9,13.3,25.3
+grad_diff,15.6,15.6,15.6,15.6,16.7,94.6
+npo,13.3,13.3,13.3,13.3,20.0,100.0
+relabel,0.0,0.0,0.0,0.0,3.3,100.0
+retrain,2.2,2.2,3.3,2.2,13.3,100.0
