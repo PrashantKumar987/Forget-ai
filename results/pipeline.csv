@@ -1,0 +1,5 @@
+name,leak,retain_acc,traces_left
+none,100.0,100.0,55
+raw_only,100.0,100.0,40
+owner,33.3,100.0,10
+traced,0.0,100.0,0
